@@ -23,7 +23,7 @@
 #'
 #' df |>
 #'   mutate(
-#'     index_sa = deseasonalize(indice, start = c(1993, 1), frequency = 12)
+#'     index_sa = deseasonalize(index, start = c(1993, 1), frequency = 12)
 #'   )
 #'
 #' @importFrom seasonal seas
